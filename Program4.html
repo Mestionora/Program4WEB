@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            marquee{
+                font-size: 30px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <marquee behavior="" direction="" onmouseover="this.stop()" onmouseleave="this.start()">Welcome to freshers world!</marquee>
+        <table border="2" align="center">
+            <tr>
+                <th colspan="2">Registration Form</th>
+            </tr>
+
+            <form action>
+                <tr>
+                    <td>Name: </td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Age: </td>
+                    <td><input type="number" id="age" name="age" min="0" max="120"></td>
+                </tr>
+
+                <tr>
+                    <td>Password: </td>
+                    <td><input type="password" name="" id=""></td>
+                </tr>
+
+                <tr>
+                    <td>Reenter password: </td>
+                    <td><input type="password" name="" id=""></td>
+                </tr>
+
+                <tr>
+                    <td rowspan="1">Select your security question: </td>
+                    <td><input type="radio" name="secQues" id="pet">What is your pet name?<br>
+                    <input type="radio" name="secQues" id="friend">Who is your best friend?<br>
+                    <input type="radio" name="secQues" id="color">What is your favourite color?<br>
+                    <input type="radio" name="secQues" id="teacher">What is your favourite color?</td> 
+                </tr>
+
+                <tr>
+                    <td>Answer of security question: </td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Email id: </td>
+                    <td><input type="text"></td>
+                </tr>
+
+                <tr>
+                    <td>Select your security question: </td>
+                    <td><input type="checkbox" name="lang" id="Malayalam">Malayalam<br>
+                    <input type="checkbox" name="lang" id="English">English<br>
+                    <input type="checkbox" name="lang" id="Hindi">Hindi</td> 
+                </tr>
+
+                <tr>
+                    <td>Upload CV: </td>
+                    <td><input type="file" name="CV"></td>
+                </tr>
+
+                <tr>
+                    <td><input type="reset"></td>
+                    <td><input type="submit"></td>
+                </tr>
+
+            </form>
+        </table>
+    </body>
+</html>
